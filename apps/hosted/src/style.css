@@ -12,7 +12,7 @@ button, input, select { font: inherit; }
 .auth .cl-formButtonPrimary { min-height: 44px; background: #224ef4; color: white; font-size: 15px; }
 .auth .cl-formButtonPrimary:hover { background: #193ed0; }
 .auth .cl-footerAction { align-items: center; }
-.auth a[href^="https://clerk.com"] { padding-block: 15px; margin-block: -15px; }
+.auth a[href^="https://go.clerk.com/"] { padding-block: 15px; margin-block: -15px; }
 .auth .cl-footerActionLink { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; color: #214bea; }
 .privacy { color: #495261; font-size: 15px; padding-block: 12px; }
 .account { display: flex; justify-content: flex-end; align-items: center; gap: 12px; padding: 8px 24px; background: white; border-bottom: 1px solid #e1e7ef; font-size: 12px; color: #56677f; }
