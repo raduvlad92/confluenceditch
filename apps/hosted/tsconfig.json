@@ -7,5 +7,5 @@
     "types": ["vite/client", "@cloudflare/workers-types"],
     "paths": { "@/*": ["../web/src/*"] }
   },
-  "include": ["src", "worker", "test", "vite.config.ts"]
+  "include": ["scripts/sample.ts", "src", "worker", "test", "vite.config.ts"]
 }
