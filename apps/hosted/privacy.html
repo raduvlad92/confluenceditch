@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy &amp; retention — ConfluenceDitch</title>
+    <meta name="description" content="How ConfluenceDitch handles sign-in, read-only access to Confluence, private exports and deletion." />
+    <meta property="og:image" content="https://confluenceditch.deletecookies.dev/share.png" />
+    <link rel="icon" href="/folder.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/home.css" />
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="/"><img src="/folder.svg" width="46" height="41" alt="" />ConfluenceDitch</a>
+      <nav aria-label="Main"><a class="sign-in" href="/app">Open app</a></nav>
+    </header>
+    <main class="policy wrap">
+      <h1>Privacy &amp; retention</h1>
+      <h2>Sign-in and storage</h2>
+      <p>Clerk handles account sign-in. ConfluenceDitch encrypts your Confluence API token in the database. Your selected pages, original API responses and files are stored privately in Cloudflare R2. You can access them through your signed-in account.</p>
+      <h2>Export limits</h2>
+      <p>The connector only reads Confluence. This early version captures up to 20 published pages per export, with attachments up to 1 MiB each and 2 MiB combined. It skips version history and source permissions. Your downloaded ZIP contains the originals. Anyone with the ZIP can read them.</p>
+      <p>Each account can run one export at a time and five per 24 hours. There’s a shared limit of 30 exports per 24 hours.</p>
+      <h2>Expiry and removal</h2>
+      <p>Connections and exports expire 24 hours after you connect. Choose <strong>Disconnect</strong> in the app to block access immediately and clear your saved credentials. You can remove your account from the account menu.</p>
+      <p>Hourly cleanup removes expired and disconnected files. A separate storage policy removes leftover files if cleanup fails. Providers may retain records in backups under their own retention policies.</p>
+    </main>
+  </body>
+</html>
